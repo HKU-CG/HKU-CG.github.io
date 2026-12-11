@@ -9,7 +9,7 @@
   {{- if $publications -}}
     <div class="joint-lab-publication-list">
       {{- range $publications.ByDate.Reverse -}}
-        {{ partial "li_citation" . }}
+        {{ partial "li_card" . }}
       {{- end -}}
     </div>
   {{- else -}}
