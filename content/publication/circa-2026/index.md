@@ -15,7 +15,9 @@ publication_short: 'arXiv Preprint'
 summary: 'Scene-grounded motion agents combine closed-loop vision-language planning and motion execution for long-horizon human-object-scene interaction.'
 joint_lab: true
 url_pdf: 'https://arxiv.org/abs/2612.14932'
-url_project: 'https://li-zp21.github.io/CIRCA/'
+links:
+- name: Project Page
+  url: 'https://li-zp21.github.io/CIRCA/'
 image:
   caption: 'CIRCA teaser'
   focal_point: ''
