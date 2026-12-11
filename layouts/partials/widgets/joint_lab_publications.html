@@ -9,7 +9,25 @@
   {{- if $publications -}}
     <div class="joint-lab-publication-list">
       {{- range $publications.ByDate.Reverse -}}
-        {{ partial "li_card" . }}
+        {{- $publication := . -}}
+        <article class="joint-lab-publication-card">
+          {{- with ($publication.Resources.ByType "image").GetMatch "*featured*" -}}
+            <a class="joint-lab-publication-teaser" href="{{ $publication.RelPermalink }}">
+              <img src="{{ .RelPermalink }}" alt="{{ $publication.Title }} teaser" loading="lazy">
+            </a>
+          {{- end -}}
+          <div class="joint-lab-publication-copy">
+            <div class="joint-lab-publication-meta">
+              {{ partial "page_metadata_authors" $publication }}
+              <span class="middot-divider"></span>
+              <span>{{ $publication.Date.Format "2006" }} · {{ $publication.Params.publication_short | default $publication.Params.publication }}</span>
+            </div>
+            <h3><a href="{{ $publication.RelPermalink }}">{{ $publication.Title }}</a></h3>
+            {{ with $publication.Params.summary }}<p class="joint-lab-publication-summary">{{ . | markdownify | emojify }}</p>{{ end }}
+            {{ $links := trim (partial "page_links" (dict "page" $publication "is_list" 1)) " \n\r\t" }}
+            {{ if $links }}<div class="btn-links">{{ $links | safeHTML }}</div>{{ end }}
+          </div>
+        </article>
       {{- end -}}
     </div>
   {{- else -}}

@@ -430,6 +430,54 @@
       max-width: 1120px;
       margin: 0 auto;
     }
+    .joint-lab-publication-card {
+      display: grid;
+      grid-template-columns: 180px minmax(0, 1fr);
+      align-items: start;
+      gap: 1rem;
+      padding: 1rem 0;
+      border-bottom: 1px solid #dbe7ec;
+      text-align: left;
+    }
+    .joint-lab-publication-teaser {
+      display: block;
+      overflow: hidden;
+      width: 100%;
+      aspect-ratio: 3 / 2;
+      background: #f2f5f6;
+    }
+    .joint-lab-publication-teaser img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+    .joint-lab-publication-copy {
+      min-width: 0;
+      text-align: left;
+    }
+    .joint-lab-publication-meta {
+      color: #64748b;
+      font-size: 0.78rem;
+      line-height: 1.45;
+    }
+    .joint-lab-publication-copy h3 {
+      margin: 0.35rem 0;
+      font-size: 1.05rem;
+      line-height: 1.35;
+    }
+    .joint-lab-publication-copy h3 a {
+      color: #173546;
+    }
+    .joint-lab-publication-summary {
+      margin: 0.35rem 0 0;
+      color: #3b5563;
+      font-size: 0.88rem;
+      line-height: 1.5;
+    }
+    .joint-lab-publication-copy .btn-links {
+      margin-top: 0.4rem;
+    }
     .joint-lab-publications-empty {
       margin: 0;
       color: #64748b;
@@ -544,6 +592,21 @@
     .dark .joint-lab-publications-heading h2 {
       color: #f8f8f2;
     }
+    .dark .joint-lab-publication-card {
+      border-bottom-color: #44475a;
+    }
+    .dark .joint-lab-publication-teaser {
+      background: #282a36;
+    }
+    .dark .joint-lab-publication-meta {
+      color: #b8becb;
+    }
+    .dark .joint-lab-publication-copy h3 a {
+      color: #f8f8f2;
+    }
+    .dark .joint-lab-publication-summary {
+      color: #d5d8e0;
+    }
     .dark .joint-lab-publications-empty {
       color: rgba(255, 255, 255, 0.68);
     }
@@ -649,6 +712,19 @@
       }
       .joint-lab-people {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+    @media (max-width: 575.98px) {
+      .joint-lab-publication-card {
+        grid-template-columns: 112px minmax(0, 1fr);
+        gap: 0.75rem;
+        padding: 0.8rem 0;
+      }
+      .joint-lab-publication-copy h3 {
+        font-size: 0.95rem;
+      }
+      .joint-lab-publication-summary {
+        font-size: 0.82rem;
       }
     }
     @media (max-width: 479.98px) {
