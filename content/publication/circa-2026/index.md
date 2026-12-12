@@ -5,8 +5,9 @@ authors:
 - Yifan Wu
 - Huaijin Pi
 - Zhouyingcheng Liao
-- Taku Komura
-- Wenjia Wang
+- Taku Komura†
+- Wenjia Wang†
+notes: '† Corresponding authors'
 date: '2026-12-09'
 draft: false
 publication_types: ['3']

@@ -21,6 +21,7 @@
               {{ partial "page_metadata_authors" $publication }}
               <span class="middot-divider"></span>
               <span>{{ $publication.Date.Format "2006" }} · {{ $publication.Params.publication_short | default $publication.Params.publication }}</span>
+              {{ with $publication.Params.notes }}<div>{{ . | markdownify }}</div>{{ end }}
             </div>
             <h3><a href="{{ $publication.RelPermalink }}">{{ $publication.Title }}</a></h3>
             {{ with $publication.Params.summary }}<p class="joint-lab-publication-summary">{{ . | markdownify | emojify }}</p>{{ end }}
